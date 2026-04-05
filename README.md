@@ -1,2 +1,4 @@
 # Obby-dla-dwoch-osob
-Lelum Polelum
+ Jest to mój projekt. 
+ planuję rozwój mapy, ale nie wiem jak to się potoczy.
+ Projekt Unity.
