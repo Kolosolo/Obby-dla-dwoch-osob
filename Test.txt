@@ -1,5 +1,0 @@
-test1
-test2
-
-linijka kodu
-for i in range(10):
